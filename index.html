@@ -82,7 +82,7 @@
                             <option>Python</option>
                             <option>DBMS</option>
                             <option>Maths</option>
-                            <option>Physics</option>
+                        
                             <option>OOP</option>
                         </select>
                         <select id="priority">
@@ -110,6 +110,57 @@
                 <h2>Today's Tasks</h2>
                 <ul id="taskList"></ul>
             </div>
+<!-- ================= QUESTION BANK ================= -->
+
+<section class="question-bank">
+
+    <h2>📚 Study Question Bank</h2>
+
+    <div class="subject-grid">
+
+        <div class="subject-card">
+            <h3>🐍 Python</h3>
+            <p>100+ Questions</p>
+            <button onclick="showSubject('python')">Open</button>
+        </div>
+
+        <div class="subject-card">
+            <h3>💾 DBMS</h3>
+            <p>100+ Questions</p>
+            <button onclick="showSubject('dbms')">Open</button>
+        </div>
+
+        <div class="subject-card">
+            <h3>💻 OOP</h3>
+            <p>100+ Questions</p>
+            <button onclick="showSubject('oops')">Open</button>
+        </div>
+
+        <div class="subject-card">
+            <h3>📐 Maths</h3>
+            <p>100+ Questions</p>
+            <button onclick="showSubject('maths')">Open</button>
+        </div>
+
+    <div id="questionContainer"></div>
+
+
+</section>
+<section class="task-box">
+    <h2>🤖 Smart AI Study Assistant</h2>
+
+    <textarea
+        id="aiPrompt"
+        rows="5"
+        placeholder="Example: I have Python exam in 5 days">
+    </textarea>
+
+    <br><br>
+
+    <button onclick="generateAI()">Generate Study Plan</button>
+
+    <div id="aiResult"></div>
+</section>
         </main>
     </div>
 
